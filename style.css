@@ -1,0 +1,161 @@
+/* Google font import link */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
+/* Reset Code Starts */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  outline: none;
+  text-decoration: none;
+  list-style-type: none;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 400;
+}
+/* Reset Code Ends */
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: antiquewhite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 32rem;
+  height: 20rem;
+  background-color: rgb(2, 160, 245);
+  border-radius: 0.6rem;
+  padding: 1rem;
+  color: white;
+  box-shadow: 0.1rem 0.1rem 0.1rem #222, -0.1rem 0 0.1rem #222;
+  font-size: 1.2rem;
+  transition: all 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0.2rem 0.2rem 0.2rem #222, -0.2rem 0 0.2rem #222;
+}
+
+.card-title{
+    text-align: center;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.form-field{
+    margin-bottom: 1rem;
+}
+
+input {
+    border: none;
+    border: 0.1rem solid;
+    border-radius: 0.6rem;
+    padding: 0.2rem;
+    background-color: rgb(50, 60, 211);
+    color: white;
+    cursor: pointer;
+    font-size: 1.2rem;
+    width: 40%;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    margin: 0 0.8rem 1rem 0;
+    padding-top: 2rem;
+}
+
+.btn {
+    border: none;
+    border: 0.1rem solid;
+    border-radius: 0.6rem;
+    padding: 0.2rem;
+    background-color: rgb(233, 158, 18);
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 1.2rem;
+}
+
+.btn:hover{
+    background-color: aliceblue;
+}
+
+p{
+    text-align: center;
+}
+
+.large-text{
+     font-size: 1.5rem;
+     color: rgb(0,0,0);
+}
+
+/* ============================= */
+/* Responsive Design */
+/* ============================= */
+
+/* Tablet view - below 992px */
+@media (max-width: 992px) {
+  .card {
+    width: 24rem;
+    height: auto; /* let card adjust height */
+    font-size: 1rem;
+  }
+
+  input {
+    width: 60%; /* bigger input on smaller screen */
+    font-size: 1rem;
+  }
+
+  .btn {
+    font-size: 1rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
+
+/* Mobile view - below 600px */
+@media (max-width: 600px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .card {
+    width: 100%;  /* full width */
+    height: auto;
+    padding: 1rem;
+    font-size: 1rem;
+  }
+
+  .card-title h1 {
+    font-size: 1.6rem;
+  }
+
+  .form-field {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  input {
+    width: 100%; /* input takes full width */
+    font-size: 1rem;
+  }
+
+  .buttons {
+    flex-direction: column; /* stack button */
+    gap: 0.5rem;
+    padding-top: 1rem;
+  }
+
+  .btn {
+    width: 100%; /* full width button */
+    font-size: 1rem;
+  }
+
+  .large-text {
+    font-size: 1.2rem;
+  }
+}
